@@ -9,7 +9,8 @@ def factorielle(n) :
 
 
 def est_carre_parfait(nombre) :
-    if nombre % 2 != 0 :
+    a = nombre ** 0.5
+    if int(a) == a :
         return True
     return False
 
